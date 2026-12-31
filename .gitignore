@@ -1,0 +1,6 @@
+# Les données brutes sont trop lourdes pour GitHub (208 Mo)
+data/*
+!data/pannes.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
