@@ -12,8 +12,8 @@ Source : Davari, N., Veloso, B., Ribeiro, R. et Gama, J. (2021). *MetroPT-3 Data
 
 ## Avancement
 
-- [ ] 1. Découvrir les données
-- [ ] 2. Résumer les mesures par heure avec SQL
+- [x] 1. Découvrir les données
+- [x] 2. Résumer les mesures par heure avec SQL
 - [ ] 3. Détecter les pannes : règle simple, puis Isolation Forest
 - [ ] 4. Évaluer : pannes repérées et fausses alertes
 - [ ] 5. Tableau de bord Power BI
